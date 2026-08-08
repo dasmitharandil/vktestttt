@@ -1,0 +1,6 @@
+{
+  "name": "SocialClaw Dashboard",
+  "description": "A social media management and AI integration dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
